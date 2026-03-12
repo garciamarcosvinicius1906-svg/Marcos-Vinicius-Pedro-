@@ -1,0 +1,7 @@
+Vecho "# MARCOS-TRAB04-FACULDADE-ADS-" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/garciamarcosvinicius1906-svg/MARCOS-TRAB04-FACULDADE-ADS-.git
+git push -u origin man 
